@@ -14,7 +14,7 @@ Esto es una modificación en local
 
 Alejandro culín.
 
-[x] Aprobado General
+- [x] Aprobado General
 
 Soy Ernesto y estoy modificando
 

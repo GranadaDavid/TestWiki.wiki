@@ -1,4 +1,4 @@
-# Repositorio de prueba - WIKIPEDIA
+#  WIKIPEDIA
 
 Bienvenidos al proyecto de TestWiki!
 
